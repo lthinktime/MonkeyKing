@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">monkey测试</string>
+
+    <!-- Navigation -->
+    <string name="nav_test">测试</string>
+    <string name="nav_reports">报告</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Test Configuration -->
+    <string name="select_app">选择测试应用</string>
+    <string name="no_app_selected">未选择应用</string>
+    <string name="event_configuration">事件配置</string>
+    <string name="event_touch">触摸事件</string>
+    <string name="event_motion">动作事件</string>
+    <string name="event_trackball">轨迹球事件</string>
+    <string name="event_nav">导航事件</string>
+    <string name="event_major_nav">主导航事件</string>
+    <string name="event_syskeys">系统按键</string>
+    <string name="event_appswitch">应用切换</string>
+    <string name="event_other">其他事件</string>
+    <string name="event_total">总计: %d%%</string>
+    <string name="event_total_error">事件比例必须等于100%%</string>
+
+    <!-- Test Parameters -->
+    <string name="test_parameters">测试参数</string>
+    <string name="event_count">事件总数</string>
+    <string name="throttle">固定延迟 (ms)</string>
+    <string name="seed">随机种子</string>
+    <string name="run_time">运行时间 (分钟)</string>
+    <string name="use_event_count">按事件总数</string>
+    <string name="use_run_time">按运行时间</string>
+
+    <!-- Advanced Options -->
+    <string name="advanced_options">高级选项</string>
+    <string name="ignore_crashes">忽略崩溃</string>
+    <string name="ignore_timeouts">忽略超时</string>
+    <string name="ignore_security_exceptions">忽略安全异常</string>
+    <string name="monitor_native_crashes">监控原生崩溃</string>
+    <string name="kill_process_after_error">错误后杀死进程</string>
+
+    <!-- Connection -->
+    <string name="connection_mode">连接模式</string>
+    <string name="wireless_mode">无线模式</string>
+    <string name="usb_mode">USB模式</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="connected">已连接</string>
+    <string name="disconnected">未连接</string>
+
+    <!-- Actions -->
+    <string name="start_test">开始测试</string>
+    <string name="stop_test">停止测试</string>
+    <string name="view_report">查看报告</string>
+    <string name="delete_report">删除报告</string>
+    <string name="share_report">分享报告</string>
+
+    <!-- Status -->
+    <string name="status_idle">空闲</string>
+    <string name="status_preparing">准备中</string>
+    <string name="status_running">运行中</string>
+    <string name="status_completed">已完成</string>
+    <string name="status_failed">失败</string>
+    <string name="status_cancelled">已取消</string>
+
+    <!-- Reports -->
+    <string name="test_reports">测试报告</string>
+    <string name="no_reports">暂无报告</string>
+    <string name="crash_count">崩溃: %d</string>
+    <string name="anr_count">ANR: %d</string>
+    <string name="events_executed">事件: %d</string>
+    <string name="duration">时长: %s</string>
+    <string name="report_detail">报告详情</string>
+
+    <!-- Errors -->
+    <string name="error_no_app_selected">请先选择测试应用</string>
+    <string name="error_event_total_invalid">事件比例总和必须等于100%%</string>
+    <string name="error_event_count_too_small">事件总数不能少于50</string>
+    <string name="error_throttle_too_small">固定延迟不能少于100ms</string>
+    <string name="error_connection_failed">连接失败</string>
+    <string name="error_test_failed">测试失败: %s</string>
+
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="theme">主题</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+</resources>
